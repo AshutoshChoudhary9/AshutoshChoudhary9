@@ -16,20 +16,22 @@
 const ashutosh = {
     location: "Lucknow, India",
     education: "B.Tech in CSE @ Bundelkhand University",
-    currentFocus: "Building scalable web applications",
-    hackathon: "Smart India Hackathon 2025 Finalist",
-    interests: ["Web Development", "Blockchain", "UI/UX Design"],
-    funFact: "Debugging is like being a detective in a crime movie where you're also the murderer"
+    currentRole: "Frontend Web Developer",
+    experience: "Frontend Developer Intern @ Cognify",
+    expertise: ["React.js", "Responsive Design", "API Integration"],
+    interests: ["Web Development", "UI/UX Design", "Performance Optimization"],
+    approach: "Writing clean, maintainable code with a focus on user experience"
 };
 ```
 
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-- 🔭 Currently working on **Blockchain Supply Chain for Agriculture**
+- 🔭 Currently working on **Full-Stack Web Applications**
 - 🌱 Learning **Advanced React Patterns & System Design**
 - 💼 Former **Frontend Developer Intern @ Cognify**
-- 🎯 2025 Goals: Contribute to Open Source & Master Full Stack
-- 💪 Fitness enthusiast who codes between sets
+- 💡 Experienced in building **responsive, user-friendly interfaces**
+- 🎯 Focus on **clean code, reusable components & modern practices**
+- 🤝 Strong collaboration skills with **backend teams & API integration**
 - 📫 Reach me: **ashutoshchaudhary143@gmail.com**
 
 <br clear="right"/>
@@ -80,28 +82,19 @@ const ashutosh = {
 
 <div align="center">
 
-### 🌾 Blockchain Supply Chain Transparency
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=blockchain-supply-chain&theme=tokyonight&hide_border=true)](https://github.com/yourusername/blockchain-supply-chain)
-
-**Smart India Hackathon 2025**  
-Transparent agricultural supply chain platform with real-time product tracking using blockchain technology.  
-`React` `Tailwind CSS` `Blockchain` `Figma`
-
----
-
 ### 🚦 Advanced Traffic Management System
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=traffic-management&theme=tokyonight&hide_border=true)](https://github.com/yourusername/traffic-management)
 
-Full-stack application integrating real-time traffic data from APIs and IoT sensors.  
-`React` `Node.js` `Express` `MongoDB` `REST APIs`
+Full-stack application integrating real-time traffic data from APIs and IoT sensors for optimized traffic flow and emergency response.  
+`React` `Node.js` `Express` `MongoDB` `REST APIs` `Real-time Data`
 
 ---
 
 ### 🎨 Portfolio Website
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=portfolio&theme=tokyonight&hide_border=true)](https://github.com/yourusername/portfolio)
 
-Personal portfolio with optimized mobile responsiveness and performance.  
-`HTML5` `CSS3` `JavaScript` `Responsive Design`
+Personal portfolio showcasing projects and skills with optimized mobile responsiveness and performance.  
+`HTML5` `CSS3` `JavaScript` `Responsive Design` `Performance Optimization`
 
 </div>
 
@@ -117,22 +110,23 @@ gantt
     B.Tech CSE           :2022-11, 2026-07
     section Experience
     Cognify Internship   :2024-05, 2024-06
-    section Achievements
-    Smart India Hackathon:2025-01, 2025-01
+    section Projects
+    Traffic Management   :2024-03, 2024-06
+    Portfolio Website    :2024-01, 2024-02
 ```
 
 ---
 
-## 🏆 Achievements & Milestones
+## 🏆 Professional Highlights
 
 <div align="center">
 
-| 🎯 Achievement | 📅 Year |
-|---------------|---------|
-| 🏅 Smart India Hackathon 2025 Finalist | 2025 |
-| 💼 Frontend Development Internship @ Cognify | 2024 |
-| 🚀 Multiple Full-Stack Projects Deployed | 2024 |
-| 🎓 Pursuing B.Tech in Computer Science | 2022-2026 |
+| 🎯 Achievement | 📅 Year | 📝 Details |
+|---------------|---------|-----------|
+| 💼 Frontend Developer Intern | 2024 | Cognify - Developed responsive web applications |
+| 🚀 Full-Stack Projects | 2024 | Multiple production-ready applications deployed |
+| 🎓 B.Tech Computer Science | 2022-2026 | Bundelkhand University, Jhansi |
+| 🏫 Senior Secondary | 2022 | UP Board - Mahatma Gandhi Inter College |
 
 </div>
 
@@ -159,6 +153,21 @@ Tailwind CSS ███████████████████░░   9
 
 ---
 
+## 💡 Core Competencies
+
+<div align="center">
+
+| Frontend Development | Backend Development | Professional Skills |
+|---------------------|---------------------|---------------------|
+| Responsive Design | RESTful APIs | Team Collaboration |
+| React Components | Database Design | Problem Solving |
+| State Management | Server Architecture | Quick Learning |
+| UI/UX Implementation | API Integration | Effective Communication |
+
+</div>
+
+---
+
 ## 🌟 Random Dev Quote
 
 <div align="center">
@@ -177,6 +186,7 @@ Tailwind CSS ███████████████████░░   9
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://yourportfolio.com)
+[![Phone](https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919682053773)
 
 </div>
 
@@ -184,10 +194,10 @@ Tailwind CSS ███████████████████░░   9
 
 <div align="center">
 
-### 💭 "Building the web, one component at a time."
+### 💭 "Building elegant solutions through clean code and thoughtful design."
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 
-**Show some ❤️ by starring some repositories!**
+**Open to collaboration and exciting opportunities!**
 
 </div>
