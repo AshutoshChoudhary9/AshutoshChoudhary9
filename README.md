@@ -1,11 +1,193 @@
-## Hello there 👋 Ashutosh Choudary 
-## From India 
-# 💫 About Me:
-🔭 Currently working on<br>Turning coffee into full-stack projects<br><br>👯 Looking to collaborate on<br>Open-source, cool ideas, and side projects<br><br>🫶 Looking for help with<br>Backend stuff that works on the first try<br><br>🌱 Currently learning<br>JavaScript, backend, and how not to break things<br><br>💬 Ask me about<br>Web dev, UI/UX, and debugging at 2 AM<br><br>⚡ Fun fact<br>I fix bugs… and sometimes create new ones 🐛
+<div align="center">
 
+# <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> Hey there! I'm Ashutosh Choudhary
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/https://www.behance.net/itsharmankit) [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/sharma.ankit) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/itsharmankit) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/itsharmankit) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/itsharmankit) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/itsharmankit) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/itsharmankit) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/itsharmankit) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:xvsankit@gmail.com) 
+### <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Frontend+Developer;Code+Enthusiast;Problem+Solver;Full+Stack+Explorer" alt="Typing SVG" />
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=plastic&logo=Flutter&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=plastic&logo=socket.io&badgeColor=010101) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=plastic&logo=Adobe%20Lightroom&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=plastic&logo=adobeindesign&logoColor=FF3366) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=plastic&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=plastic&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=plastic&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Affinity Photo](https://img.shields.io/badge/affinityphoto-%237E4DD2.svg?style=plastic&logo=affinity-photo&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=plastic&logo=xbox&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=plastic&logo=nVIDIA&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white)
+<img src="https://komarev.com/ghpvc/?username=yourusername&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+
+</div>
+
+---
+
+## 🚀 About Me
+
+```javascript
+const ashutosh = {
+    location: "Lucknow, India",
+    education: "B.Tech in CSE @ Bundelkhand University",
+    currentFocus: "Building scalable web applications",
+    hackathon: "Smart India Hackathon 2025 Finalist",
+    interests: ["Web Development", "Blockchain", "UI/UX Design"],
+    funFact: "Debugging is like being a detective in a crime movie where you're also the murderer"
+};
+```
+
+<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+
+- 🔭 Currently working on **Blockchain Supply Chain for Agriculture**
+- 🌱 Learning **Advanced React Patterns & System Design**
+- 💼 Former **Frontend Developer Intern @ Cognify**
+- 🎯 2025 Goals: Contribute to Open Source & Master Full Stack
+- 💪 Fitness enthusiast who codes between sets
+- 📫 Reach me: **ashutoshchaudhary143@gmail.com**
+
+<br clear="right"/>
+
+---
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+### Languages & Frameworks
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</div>
+
+---
+
+## 🎯 Featured Projects
+
+<div align="center">
+
+### 🌾 Blockchain Supply Chain Transparency
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=blockchain-supply-chain&theme=tokyonight&hide_border=true)](https://github.com/yourusername/blockchain-supply-chain)
+
+**Smart India Hackathon 2025**  
+Transparent agricultural supply chain platform with real-time product tracking using blockchain technology.  
+`React` `Tailwind CSS` `Blockchain` `Figma`
+
+---
+
+### 🚦 Advanced Traffic Management System
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=traffic-management&theme=tokyonight&hide_border=true)](https://github.com/yourusername/traffic-management)
+
+Full-stack application integrating real-time traffic data from APIs and IoT sensors.  
+`React` `Node.js` `Express` `MongoDB` `REST APIs`
+
+---
+
+### 🎨 Portfolio Website
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=portfolio&theme=tokyonight&hide_border=true)](https://github.com/yourusername/portfolio)
+
+Personal portfolio with optimized mobile responsiveness and performance.  
+`HTML5` `CSS3` `JavaScript` `Responsive Design`
+
+</div>
+
+---
+
+## 💼 Professional Journey
+
+```mermaid
+gantt
+    title My Development Timeline
+    dateFormat YYYY-MM
+    section Education
+    B.Tech CSE           :2022-11, 2026-07
+    section Experience
+    Cognify Internship   :2024-05, 2024-06
+    section Achievements
+    Smart India Hackathon:2025-01, 2025-01
+```
+
+---
+
+## 🏆 Achievements & Milestones
+
+<div align="center">
+
+| 🎯 Achievement | 📅 Year |
+|---------------|---------|
+| 🏅 Smart India Hackathon 2025 Finalist | 2025 |
+| 💼 Frontend Development Internship @ Cognify | 2024 |
+| 🚀 Multiple Full-Stack Projects Deployed | 2024 |
+| 🎓 Pursuing B.Tech in Computer Science | 2022-2026 |
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=tokyo-night&hide_border=true&area=true" width="100%">
+</div>
+
+---
+
+## 🎨 Skill Proficiency
+
+```text
+JavaScript   ████████████████████░   95%
+React        ███████████████████░░   90%
+HTML/CSS     ████████████████████░   95%
+Node.js      ██████████████░░░░░░░   70%
+MongoDB      █████████████░░░░░░░░   65%
+Tailwind CSS ███████████████████░░   90%
+```
+
+---
+
+## 🌟 Random Dev Quote
+
+<div align="center">
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashutoshchaudhary143@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://yourportfolio.com)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💭 "Building the web, one component at a time."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+
+**Show some ❤️ by starring some repositories!**
+
+</div>
