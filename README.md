@@ -6,11 +6,8 @@
 
 ### <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=01010111+01100101+01101100+01100011+01101111+01101101+01100101+👋;Frontend+Developer+💻;React+%26+JavaScript+Expert+⚡;Building+Scalable+Web+Applications+🚀;const+code+=+passion+%2B+creativity+%3B;Open+to+Collaboration+🤝" alt="Typing SVG" />
 
-<img src="https://komarev.com/ghpvc/?username=yourusername&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 
-<a href="https://github.com/yourusername?tab=followers">
-  <img src="https://img.shields.io/github/followers/yourusername?label=Followers&style=social" alt="GitHub Badge">
-</a>
+
 
 </div>
 
