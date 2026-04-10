@@ -68,19 +68,6 @@ const ashutosh = {
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</div>
-
----
-
 ## 🎯 Featured Projects
 
 <div align="center">
@@ -103,23 +90,6 @@ Personal portfolio showcasing projects and skills with optimized mobile responsi
 
 ---
 
-## 💼 Professional Journey
-
-```mermaid
-gantt
-    title My Development Timeline
-    dateFormat YYYY-MM
-    section Education
-    B.Tech CSE           :2022-11, 2026-07
-    section Experience
-    Cognify Internship   :2024-05, 2024-06
-    section Projects
-    Traffic Management   :2024-03, 2024-06
-    Portfolio Website    :2024-01, 2024-02
-```
-
----
-
 ## 🏆 Professional Highlights
 
 <div align="center">
@@ -131,14 +101,6 @@ gantt
 | 🎓 B.Tech Computer Science | 2022-2026 | Bundelkhand University, Jhansi |
 | 🏫 Senior Secondary | 2022 | UP Board - Mahatma Gandhi Inter College |
 
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=tokyo-night&hide_border=true&area=true" width="100%">
 </div>
 
 ---
