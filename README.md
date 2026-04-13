@@ -66,30 +66,6 @@ const ashutosh = {
 
 </div>
 
----
-
-## 🎯 Featured Projects
-
-<div align="center">
-
-### 🚦 Advanced Traffic Management System
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=traffic-management&theme=tokyonight&hide_border=true)](https://github.com/yourusername/traffic-management)
-
-Full-stack application integrating real-time traffic data from APIs and IoT sensors for optimized traffic flow and emergency response.  
-`React` `Node.js` `Express` `MongoDB` `REST APIs` `Real-time Data`
-
----
-
-### 🎨 Portfolio Website
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=portfolio&theme=tokyonight&hide_border=true)](https://github.com/yourusername/portfolio)
-
-Personal portfolio showcasing projects and skills with optimized mobile responsiveness and performance.  
-`HTML5` `CSS3` `JavaScript` `Responsive Design` `Performance Optimization`
-
-</div>
-
----
-
 ## 🏆 Professional Highlights
 
 <div align="center">
